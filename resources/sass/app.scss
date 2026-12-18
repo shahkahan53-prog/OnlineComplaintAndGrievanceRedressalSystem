@@ -1,0 +1,157 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+body {
+	background: var(--bs-tertiary-bg);
+	color: var(--bs-body-color);
+}
+
+.auth-wrapper {
+	min-height: calc(100vh - 120px);
+}
+
+#app {
+	min-height: 100vh;
+}
+
+.app-main {
+	padding-bottom: 2rem;
+}
+
+.navbar-brand {
+	letter-spacing: 0.01em;
+}
+
+.auth-card {
+	border-radius: 1rem;
+}
+
+.card {
+	border: 1px solid var(--bs-border-color);
+	border-radius: 1rem;
+	box-shadow: var(--bs-box-shadow-sm);
+}
+
+.card-header {
+	border-bottom-color: var(--bs-border-color);
+	padding: 0.9rem 1rem;
+	font-weight: 600;
+}
+
+.btn {
+	border-radius: 0.7rem;
+}
+
+.form-control,
+.form-select {
+	border-radius: 0.7rem;
+}
+
+.dashboard-shell {
+	min-height: 100vh;
+}
+
+.sidebar {
+	width: 260px;
+	background: var(--bs-dark);
+	border-right: 1px solid var(--bs-border-color-translucent);
+}
+
+.sidebar .nav-link {
+	color: rgba(var(--bs-light-rgb), 0.8);
+	border-radius: 0.5rem;
+	margin-bottom: 0.35rem;
+	padding: 0.6rem 0.75rem;
+	font-weight: 500;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+	background: rgba(var(--bs-primary-rgb), 0.25);
+	color: var(--bs-white);
+}
+
+.content-area {
+	flex: 1;
+	min-width: 0;
+}
+
+.topbar {
+	background: var(--bs-body-bg);
+	border-bottom: 1px solid var(--bs-border-color);
+}
+
+.metric-card {
+	border: 0;
+	border-radius: 1rem;
+}
+
+.metric-icon {
+	width: 46px;
+	height: 46px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 0.7rem;
+	font-size: 1.25rem;
+}
+
+.table thead th {
+	white-space: nowrap;
+	font-size: 0.82rem;
+	text-transform: uppercase;
+	color: var(--bs-secondary-color);
+	letter-spacing: 0.04em;
+}
+
+.timeline {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+
+.timeline-step {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+	color: var(--bs-secondary-color);
+	font-weight: 600;
+}
+
+.timeline-dot {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background: var(--bs-border-color);
+}
+
+.timeline-step.active {
+	color: var(--bs-success-text-emphasis);
+}
+
+.timeline-step.active .timeline-dot {
+	background: var(--bs-success);
+}
+
+.timeline-divider {
+	width: 30px;
+	height: 2px;
+	background: var(--bs-border-color);
+}
+
+@media (max-width: 991.98px) {
+	.sidebar {
+		width: 100%;
+	}
+
+	.dashboard-shell {
+		flex-direction: column;
+	}
+}
